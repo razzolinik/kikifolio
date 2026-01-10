@@ -3,6 +3,7 @@ import { ChevronLeft, ChevronRight, Award } from 'lucide-react';
 import ScrollReveal from './ScrollReveal';
 import cUI from '@/assets/certificado-UI.png';
 import cMET from '@/assets/MET.png';
+import cUSAL from '@/assets/certificado USAL.jpg';
 import cAI from '@/assets/cAI.png';
 
 const certifications = [
@@ -18,6 +19,7 @@ const certifications = [
     title: 'Fullstack Web Development Certification',
     issuer: 'Fundación Pescar & Educación IT',
     description: 'Completed a comprehensive fullstack web development program covering both frontend and backend technologies.',
+    image: cUSAL,
   },
   {
     id: 3,

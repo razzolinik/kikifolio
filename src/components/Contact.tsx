@@ -2,7 +2,7 @@ import { useState } from 'react';
 import { Mail, Linkedin, Github, MapPin, Send, Download, Phone } from 'lucide-react';
 import { toast } from '@/hooks/use-toast';
 import ScrollReveal from './ScrollReveal';
-import CV from '@/assets/cv_khiaraRazzolini_eng.pdf';
+import CV from '@/assets/cv_RazzoliniKhiara_H.pdf';
 
 const Contact = () => {
   const [formData, setFormData] = useState({
@@ -23,7 +23,7 @@ const Contact = () => {
     const handleDownloadCV = () => {
     const link = document.createElement('a');
     link.href = CV;
-    link.download = 'cv_khiaraRazzolini_eng.pdf';
+    link.download = 'cv_RazzoliniKhiara_H';
     link.click();
   };
 

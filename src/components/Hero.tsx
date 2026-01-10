@@ -1,13 +1,13 @@
 import { ArrowDown, Download, Mail } from 'lucide-react';
 import heroBg from '@/assets/hero-bg.png';
 import kikiLogo from '@/assets/kiki-logo.png';
-import CV from '@/assets/cv_khiaraRazzolini_eng.pdf';
+import CV from '@/assets/cv_RazzoliniKhiara_H.pdf';
 
 const Hero = () => {
   const handleDownloadCV = () => {
     const link = document.createElement('a');
     link.href = CV;
-    link.download = 'cv_khiaraRazzolini_eng.pdf';
+    link.download = 'cv_RazzoliniKhiara_H.pdf';
     link.click();
   };
 
