@@ -19,61 +19,99 @@ const Education = () => {
           </div>
         </ScrollReveal>
 
-        <div className="grid lg:grid-cols-2 gap-8 max-w-5xl mx-auto">
-          {/* University */}
+        <div className="flex flex-col gap-8 max-w-5xl mx-auto">
+
+          {/* UTN FRSN — Hero card, full width */}
           <ScrollReveal delay={100}>
-            <div className="glass-panel rounded-2xl p-8 h-full hover:-translate-y-2 transition-all duration-500 group">
-              <div className="flex items-start gap-4">
-                <div className="w-14 h-14 rounded-full bg-pink/20 flex items-center justify-center flex-shrink-0 group-hover:glow-soft transition-all">
-                  <GraduationCap className="w-7 h-7 text-pink" />
+            <div className="glass-panel rounded-2xl p-8 hover:-translate-y-2 transition-all duration-500 group border border-pink/30 bg-pink/5">
+              <div className="flex items-start gap-6">
+                <div className="w-16 h-16 rounded-full bg-pink/25 flex items-center justify-center flex-shrink-0 group-hover:glow-soft transition-all">
+                  <GraduationCap className="w-8 h-8 text-pink" />
                 </div>
-                <div>
-                  <span className="text-sm text-muted-foreground">University Studies</span>
-                  <h3 className="text-xl font-display font-medium mt-1">
+                <div className="flex-1">
+                  <div className="flex items-center gap-3 flex-wrap">
+                    <span className="text-sm text-muted-foreground">University Studies</span>
+                    <span className="px-3 py-0.5 rounded-full bg-pink text-white text-xs font-semibold tracking-wide">
+                      Current
+                    </span>
+                  </div>
+                  <h3 className="text-2xl font-display font-medium mt-2">
                     Associate's Degree in Computer Programming
                   </h3>
-                  <p className="text-pink font-medium mt-2">
-                    Universidad Nacional de Santiago del Estero
+                  <p className="text-pink font-semibold mt-2 text-base">
+                    Universidad Tecnológica Nacional — FRSN
                   </p>
-                  <p className="text-muted-foreground text-sm mt-2">
-                    Building a strong foundation in computer science fundamentals, algorithms, and software development.
+                  <p className="text-muted-foreground text-sm mt-3 max-w-2xl">
+                    Admission approved and currently in the process of requesting credit transfers from previous studies.
                   </p>
                 </div>
               </div>
             </div>
           </ScrollReveal>
 
-          {/* Training Program */}
-          <ScrollReveal delay={200}>
-            <div className="glass-panel rounded-2xl p-8 h-full hover:-translate-y-2 transition-all duration-500 group">
-              <div className="flex items-start gap-4">
-                <div className="w-14 h-14 rounded-full bg-pink/20 flex items-center justify-center flex-shrink-0 group-hover:glow-soft transition-all">
-                  <Award className="w-7 h-7 text-pink" />
-                </div>
-                <div>
-                  <span className="text-sm text-muted-foreground">Training Program</span>
-                  <h3 className="text-xl font-display font-medium mt-1">
-                    Fullstack Web Development
-                  </h3>
-                  <p className="text-pink font-medium mt-2">Educación IT</p>
-                  <p className="text-muted-foreground text-sm mt-2">
-                    Scholarship from Fundación Pescar with support from L'Oréal Fund for Women, Fundación Karuna & JP Morgan.
-                  </p>
-                  <div className="flex flex-wrap gap-2 mt-3">
-                    <span className="px-3 py-1 rounded-full bg-muted text-muted-foreground text-xs">
-                      +220h Technical Skills
-                    </span>
-                    <span className="px-3 py-1 rounded-full bg-muted text-muted-foreground text-xs">
-                      +80h Soft Skills
-                    </span>
+          {/* Second row: UNSE + Training Program */}
+          <div className="grid lg:grid-cols-2 gap-8">
+
+            {/* UNSE — Incomplete */}
+            <ScrollReveal delay={200}>
+              <div className="glass-panel rounded-2xl p-8 h-full hover:-translate-y-2 transition-all duration-500 group">
+                <div className="flex items-start gap-4">
+                  <div className="w-14 h-14 rounded-full bg-pink/20 flex items-center justify-center flex-shrink-0 group-hover:glow-soft transition-all">
+                    <GraduationCap className="w-7 h-7 text-pink" />
+                  </div>
+                  <div className="flex-1">
+                    <div className="flex items-center gap-2 flex-wrap">
+                      <span className="text-sm text-muted-foreground">University Studies</span>
+                      <span className="px-2 py-0.5 rounded-full bg-muted text-muted-foreground text-xs font-medium">
+                        Incomplete
+                      </span>
+                    </div>
+                    <h3 className="text-xl font-display font-medium mt-1">
+                      Associate's Degree in Computer Programming
+                    </h3>
+                    <p className="text-pink font-medium mt-2">
+                      Universidad Nacional de Santiago del Estero
+                    </p>
+                    <p className="text-muted-foreground text-sm mt-2">
+                      Built a solid foundation in computer science fundamentals, algorithms, and software development. Completed 13 out of 21 subjects.
+                    </p>
                   </div>
                 </div>
               </div>
-            </div>
-          </ScrollReveal>
+            </ScrollReveal>
 
-          {/* Certifications */}
-          <ScrollReveal delay={300} className="lg:col-span-2">
+            {/* Training Program */}
+            <ScrollReveal delay={250}>
+              <div className="glass-panel rounded-2xl p-8 h-full hover:-translate-y-2 transition-all duration-500 group">
+                <div className="flex items-start gap-4">
+                  <div className="w-14 h-14 rounded-full bg-pink/20 flex items-center justify-center flex-shrink-0 group-hover:glow-soft transition-all">
+                    <Award className="w-7 h-7 text-pink" />
+                  </div>
+                  <div>
+                    <span className="text-sm text-muted-foreground">Training Program</span>
+                    <h3 className="text-xl font-display font-medium mt-1">
+                      Fullstack Web Development
+                    </h3>
+                    <p className="text-pink font-medium mt-2">Educación IT</p>
+                    <p className="text-muted-foreground text-sm mt-2">
+                      Scholarship from Fundación Pescar with support from L'Oréal Fund for Women, Fundación Karuna & JP Morgan.
+                    </p>
+                    <div className="flex flex-wrap gap-2 mt-3">
+                      <span className="px-3 py-1 rounded-full bg-muted text-muted-foreground text-xs">
+                        +220h Technical Skills
+                      </span>
+                      <span className="px-3 py-1 rounded-full bg-muted text-muted-foreground text-xs">
+                        +80h Soft Skills
+                      </span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </ScrollReveal>
+          </div>
+
+          {/* Continuous Learning — full width */}
+          <ScrollReveal delay={300}>
             <div className="glass-panel rounded-2xl p-8 hover:-translate-y-2 transition-all duration-500 group">
               <div className="flex items-start gap-4">
                 <div className="w-14 h-14 rounded-full bg-pink/20 flex items-center justify-center flex-shrink-0 group-hover:glow-soft transition-all">
@@ -82,18 +120,19 @@ const Education = () => {
                 <div className="flex-1">
                   <span className="text-sm text-muted-foreground">Relevant Courses</span>
                   <h3 className="text-xl font-display font-medium mt-1">
-                    Continuous Learning
+                    Continuous Learning: What I'm Studying Now 
                   </h3>
                   <div className="flex flex-wrap gap-3 mt-4">
                     <span className="skill-badge">Cybersecurity</span>
-                    <span className="skill-badge">Web Development</span>
-                    <span className="skill-badge">Agile Methodologies</span>
-                    <span className="skill-badge">SCRUM Master</span>
+                    <span className="skill-badge">Spring Boot</span>
+                    <span className="skill-badge">Amazon Web Services</span>
+                    <span className="skill-badge">QA Manual</span>
                   </div>
                 </div>
               </div>
             </div>
           </ScrollReveal>
+
         </div>
       </div>
     </section>

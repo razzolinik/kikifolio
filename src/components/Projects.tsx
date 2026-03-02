@@ -5,8 +5,19 @@ import pescandoPreview from '@/assets/pescando-preview.png';
 import wisteriaPreview from '@/assets/wisteria-preview.png';
 import fastnotesPreview from '@/assets/fn-preview.png';
 import mallaPreview from '@/assets/malla-preview.png';
+import kikiPreview from '@/assets/kiki-preview.png';
 
 const projects = [
+  {
+    id: 0,
+    title: 'Kiki - Tech Store : E-commerce Platform',
+    description: 'A full-stack e-commerce platform built with React, Node.js, Express, and MongoDB Atlas. Features include product listings, shopping cart, user authentication with Google OAuth and payment integration using Mercado Pago API. Deployed on Render and Vercel.',
+    tech: ['React', 'Node.js', 'Express', 'MongoDB', 'APIs', 'TypeScript', 'TailwindCSS'],
+    demoUrl: 'https://kiki-tech-store.vercel.app/',
+    githubUrl: 'https://github.com/razzolinik/kiki-tech-store',
+    image: kikiPreview,
+  },
+
   {
     id: 1,
     title: 'Tu Volkswagen hoy : Volkswagen Sales Advisor Platform',
@@ -56,15 +67,6 @@ const projects = [
     githubUrl: 'https://github.com/razzolinik/MallaInteractivaPUI',
     gradient: 'from-accent/50 to-pink-light/50',
     image: mallaPreview,
-  },
-  {
-    id: 6,
-    title: 'Project Coming Soon',
-    description: 'Work in progress! Stay tuned for this Gym and Spa Web landing page',
-    tech: ['React', 'TypeScript', 'Tailwind'],
-    demoUrl: '#',
-    githubUrl: '#',
-    gradient: 'from-pink/50 to-accent/60',
   },
 ];
 
