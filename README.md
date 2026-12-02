@@ -1,82 +1,55 @@
-# 🌸 Kikifolio — Personal Web Developer Portfolio
+# Kikifolio
 
-**Kikifolio** is my personal developer portfolio built to showcase my work, skills, certifications, and projects as a **Fullstack Web Developer**.  
-Designed with a modern aesthetic, smooth animations, and a strong focus on user experience, this site reflects my style as a developer and creator.
+Personal portfolio of Khiara Razzolini, full-stack developer working with React, Node, Java and automation in n8n.
 
-🔗 **Live Demo:** https://kikifolio.netlify.app  
-📌 **Tech Stack:** React · Vite · TypeScript · TailwindCSS · Lucide Icons
+**Live:** https://kikifolio.netlify.app
 
----
+## Stack
 
-## ✨ Features
+React 18, TypeScript, Vite, Tailwind CSS and Lucide icons. Hosted on Netlify, with the contact form on Netlify Forms.
 
-### 🎨 Modern & Elegant UI  
-- Soft gradients, glassmorphism, floating elements, and clean typography.  
-- Fully responsive design adapted for mobile, tablet, and desktop.
+## Run it
 
-### 🧩 Sections Included  
-- **Hero** → Name, tagline, animated elements, and CV download.  
-- **About Me** → Profile summary and skills overview.  
-- **Featured Projects** → Cards with previews, stack badges, demo links, and GitHub repositories.  
-- **Certifications Carousel** → Interactive slider with certificate previews and descriptions.  
-- **Contact Section** → Email links and social media references.
+```bash
+npm install
+npm run dev      # http://localhost:8080
+npm run lint
+npm run build    # output in dist/
+```
 
-### 📄 CV Download  
-- PDF handled through Vite asset imports for optimized loading.
+## Editing the content
 
-### 🎬 Smooth Animations  
-- Custom `ScrollReveal` component for intersection-based animations.  
-- Hover effects, transitions, and parallax-inspired visuals.
+Content lives in `src/data`, separate from the components:
 
----
+| File | What it holds |
+| --- | --- |
+| `projects.ts` | Case study, featured projects and other work |
+| `experience.ts` | Work experience |
+| `skills.ts` | Capabilities and the project that proves each one |
+| `education.ts` | Degrees, training and progress |
+| `certifications.ts` | Certifications carousel |
+| `services.ts` | Freelance services listed in Contact |
+| `site.ts` | Contact links and CV |
 
-## 🛠️ Tech Stack
+- An empty link hides its button. A missing image shows a placeholder with the project name.
+- Projects with status `in-progress` or `placeholder` use the dashed card.
+- Everything still to be filled in is marked with `TODO(kiki)`.
 
-### **Frontend**
-- ⚛️ React 18  
-- ⚡ Vite  
-- 🧩 TypeScript  
-- 🎨 TailwindCSS  
-- 🖼️ Lucide React Icons  
+## Structure
 
-### **Deployment**
-- 🚀 Netlify  
-- Automated builds and asset optimization included.
+```
+public/            favicon, OG image, _headers, robots.txt, sitemap.xml
+src/
+  assets/          images in WebP and the CV
+  components/      page sections and shared pieces
+  data/            site content
+  hooks/           scroll reveal
+  pages/           home and 404
+```
 
----
+The contact form needs its fields in two places: `src/components/ContactForm.tsx` and the hidden copy in `index.html`
+that Netlify reads at build time.
 
-## 📂 Project Structure
-kikifolio/
-│── public/
-│── src/
-│ ├── assets/ # Images, logos, certificate previews, CV PDF
-│ ├── components/ # UI components (Hero, Projects, Certifications...)
-│ ├── hooks/ # Custom hooks (ScrollReveal, etc.)
-│ ├── layouts/ # Layout wrappers
-│ ├── styles/ # Tailwind config + global styles
-│ ├── App.tsx
-│ └── main.tsx
-│── package.json
-│── tailwind.config.cjs
-│── tsconfig.json
-└── README.md
+## Contact
 
----
-## 📬 Contact
-
-If you'd like to collaborate, hire me, or just say hi:
-
-Email: khiararazzolini@gmail.com
-
-GitHub: https://github.com/razzolinik
-
-LinkedIn: https://linkedin.com/in/razzolinik
-
-## ⭐ Contributing
-
-This is a personal project, but suggestions and improvements are always welcome!
-Open an issue or submit a pull request.
-
-📄 License
-
-This project is licensed under the MIT License.
+khiararazzolini@gmail.com · [GitHub](https://github.com/razzolinik) · [LinkedIn](https://www.linkedin.com/in/razzolinik/)
