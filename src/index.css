@@ -107,6 +107,10 @@
     @apply inline-flex items-center rounded-full border border-charcoal px-5 py-2 text-sm font-medium transition-colors hover:bg-charcoal hover:text-cream;
   }
 
+  .carousel-button {
+    @apply flex h-11 w-11 items-center justify-center rounded-full border border-charcoal/40 transition-colors hover:border-charcoal hover:bg-charcoal hover:text-cream;
+  }
+
   .nav-link {
     @apply text-sm text-foreground/75 decoration-pink decoration-2 underline-offset-8 transition-colors hover:text-foreground hover:underline;
   }
