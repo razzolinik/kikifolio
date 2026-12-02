@@ -158,12 +158,9 @@ export const projects: Project[] = [
     title: 'Tu Volkswagen hoy',
     kind: 'other',
     status: 'done',
-    summary: 'Website for a real sales advisor, with custom domain setup.',
+    summary: 'One of my first projects: a website for a real sales advisor, with custom domain setup (the domain is no longer active).',
     tech: ['React', 'TypeScript', 'Tailwind', 'shadcn/ui'],
-    links: {
-      demo: '', // TODO(kiki): https://razzoliniventas.com/ no resuelve (dominio inexistente). Volver a cargarlo cuando ande
-      repo: 'https://github.com/razzolinik/razzolini-vw',
-    },
+    links: { repo: 'https://github.com/razzolinik/razzolini-vw' },
   },
   {
     id: 'cometa',

@@ -18,7 +18,7 @@ export const certifications: Certification[] = [
     title: 'English C1',
     issuer: 'MET, Michigan Language Assessment',
     status: 'completed',
-    description: 'C1 level, assessed in listening and reading.',
+    description: 'C1 level. I read, write, understand and speak English comfortably.',
     image: { src: met, width: 850, height: 1100, alt: 'MET certificate of achievement: C1 level in English' },
   },
   {
