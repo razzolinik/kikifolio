@@ -5,11 +5,14 @@ import Skills from '@/components/Skills';
 import Projects from '@/components/Projects';
 import Experience from '@/components/Experience';
 import Education from '@/components/Education';
-import Certifications from '@/components/Certifications';
+import CaseStudy from '@/components/CaseStudy';
 import Contact from '@/components/Contact';
 import Footer from '@/components/Footer';
+import { usePageMotion } from '@/hooks/usePageMotion';
 
 const Index = () => {
+  usePageMotion();
+
   return (
     <>
       <a
@@ -22,11 +25,11 @@ const Index = () => {
       <main id="main" tabIndex={-1} className="outline-none">
         <Hero />
         <About />
-        <Skills />
         <Projects />
-        <Experience />
         <Education />
-        <Certifications />
+        <Skills />
+        <Experience />
+        <CaseStudy />
         <Contact />
       </main>
       <Footer />

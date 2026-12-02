@@ -1,37 +1,34 @@
 export type Education = {
   id: string;
+  year: string;
   title: string;
   institution: string;
-  status?: 'Current' | 'Incomplete';
-  description?: string;
-  facts?: string[];
+  line?: string;
   progress?: { passed: number; total: number; gpa?: string };
 };
 
 export const education: Education[] = [
   {
     id: 'utn',
-    title: "Associate's Degree in Computer Programming",
-    institution: 'UTN — Facultad Regional Mendoza (FRM)',
-    status: 'Current',
+    year: '2026, now',
+    title: 'Programming degree',
+    institution: 'UTN, Facultad Regional Mendoza',
     progress: { passed: 12, total: 17, gpa: '9.20 / 10' }, // TODO(kiki): confirmar el promedio exacto
   },
   {
     id: 'pescar',
+    year: '2025',
     title: 'Fullstack Web Development',
-    institution: 'Educación IT',
-    description:
-      "Scholarship from Fundación Pescar with support from L'Oréal Fund for Women, Fundación Karuna & JP Morgan.",
-    facts: ['+220h technical skills', '+80h soft skills'],
+    institution: 'Educación IT, with a Fundación Pescar scholarship',
+    line: "Backed by L'Oréal Fund for Women, Fundación Karuna and JP Morgan. Over 220 hours of code and 80 of soft skills.",
   },
   {
     id: 'unse',
-    title: "Associate's Degree in Computer Programming",
+    year: '2022 to 2025',
+    title: 'Programming degree, first round',
     institution: 'Universidad Nacional de Santiago del Estero',
-    status: 'Incomplete',
-    description:
-      'Computer science fundamentals, algorithms and software development. Completed 13 out of 21 subjects.',
+    line: '13 of 21 subjects, then I moved to UTN.',
   },
 ];
 
-export const studyingNow = ['Cybersecurity', 'Spring Boot', 'Amazon Web Services'];
+export const studyingNow = ['Cybersecurity', 'Spring Boot', 'AWS'];

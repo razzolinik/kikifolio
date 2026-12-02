@@ -6,8 +6,6 @@ export const site = {
   email: 'khiararazzolini@gmail.com',
   github: 'https://github.com/razzolinik',
   linkedin: 'https://www.linkedin.com/in/razzolinik/',
-  whatsapp: 'https://wa.me/5493855102923',
-  phone: '+54 9 385 510-2923',
   location: 'Santiago del Estero, Argentina',
 };
 

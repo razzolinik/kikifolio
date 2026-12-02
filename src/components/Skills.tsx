@@ -1,32 +1,31 @@
-import { capabilities } from '@/data/skills';
+import { skillGroups } from '@/data/skills';
 import ScrollReveal from './ScrollReveal';
 import SectionHeading from './SectionHeading';
 
 const Skills = () => {
   return (
-    <section id="skills" className="section bg-muted">
+    <section id="skills" className="bg-muted py-16 md:py-20">
       <div className="wrap">
-        <SectionHeading index={2}>
-          What I can do, <span className="italic">and where to see it</span>
-        </SectionHeading>
+        <SectionHeading className="!mb-8">The toolbox</SectionHeading>
 
-        <ScrollReveal>
-          <ul className="divide-y divide-charcoal/15 border-y border-charcoal/15">
-            {capabilities.map((capability) => (
-              <li key={capability.id} className="grid gap-x-10 gap-y-3 py-6 md:grid-cols-[1fr_1.5fr] lg:grid-cols-[1fr_1.4fr_1fr]">
-                <h3 className="text-2xl">{capability.title}</h3>
-                <p className="leading-relaxed text-foreground/80">{capability.includes.join(', ')}</p>
-                <ul className="flex flex-wrap content-start gap-x-5 gap-y-2 text-sm md:col-start-2 lg:col-start-auto lg:flex-col">
-                  {capability.proof.map(({ label, href }) => (
-                    <li key={label}>
-                      <a href={href} className="text-link">{label}</a>
-                    </li>
-                  ))}
-                </ul>
-              </li>
-            ))}
-          </ul>
-        </ScrollReveal>
+        <div className="grid gap-x-10 gap-y-9 sm:grid-cols-2 lg:grid-cols-4">
+          {skillGroups.map(({ title, items, seenIn }, index) => (
+            <ScrollReveal key={title} delay={(index % 4) * 90}>
+              <h3 className="text-2xl">{title}</h3>
+              <ul className="mt-3 flex flex-wrap gap-2">
+                {items.map((item) => (
+                  <li key={item} className="chip">{item}</li>
+                ))}
+              </ul>
+              <a
+                href={seenIn.href}
+                className="mt-2 inline-block py-1 text-xs text-muted-foreground underline decoration-pink underline-offset-4 transition-colors hover:text-rose-ink"
+              >
+                Seen in {seenIn.label}
+              </a>
+            </ScrollReveal>
+          ))}
+        </div>
       </div>
     </section>
   );

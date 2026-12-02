@@ -8,7 +8,8 @@ export type Certification = {
   title: string;
   issuer: string;
   status: 'completed' | 'in-progress';
-  description?: string;
+  year?: string;
+  line?: string;
   image?: { src: string; width: number; height: number; alt: string };
 };
 
@@ -18,14 +19,16 @@ export const certifications: Certification[] = [
     title: 'English C1',
     issuer: 'MET, Michigan Language Assessment',
     status: 'completed',
-    description: 'C1 level. I read, write, understand and speak English comfortably.',
+    year: '2022',
+    line: 'I read, write, understand and speak it comfortably.',
     image: { src: met, width: 850, height: 1100, alt: 'MET certificate of achievement: C1 level in English' },
   },
   {
     id: 'itba-full-stack',
     title: 'Full Stack Web Developer',
-    issuer: 'ITBA · Santander Open Academy scholarship',
+    issuer: 'ITBA, Santander Open Academy scholarship',
     status: 'completed',
+    year: undefined, // TODO(kiki): año del certificado de ITBA
     image: undefined, // TODO(kiki): imagen del certificado de ITBA
   },
   {
@@ -33,6 +36,7 @@ export const certifications: Certification[] = [
     title: 'QA Manual',
     issuer: 'xAcademy',
     status: 'completed',
+    year: undefined, // TODO(kiki): año del certificado de xAcademy
     image: undefined, // TODO(kiki): imagen del certificado de xAcademy
   },
   {
@@ -40,14 +44,15 @@ export const certifications: Certification[] = [
     title: 'Governance, Risk and Compliance',
     issuer: 'IBM',
     status: 'completed',
+    year: undefined, // TODO(kiki): año del certificado de IBM GRC
     image: undefined, // TODO(kiki): imagen del certificado de IBM GRC
   },
   {
     id: 'pescar-full-stack',
     title: 'Fullstack Web Development',
-    issuer: 'Fundación Pescar & Educación IT',
+    issuer: 'Fundación Pescar and Educación IT',
     status: 'completed',
-    description: 'Training program covering both front-end and back-end technologies.',
+    year: '2025',
     image: {
       src: usalPescar,
       width: 1000,
@@ -57,10 +62,10 @@ export const certifications: Certification[] = [
   },
   {
     id: 'ui-design',
-    title: 'User Interface Design (UI)',
+    title: 'User Interface Design',
     issuer: 'Secretaría de Innovación, Ciencia y Tecnología',
     status: 'completed',
-    description: 'A 25-hour course on user interface design.',
+    year: '2025',
     image: { src: uiDesign, width: 1000, height: 706, alt: 'User interface design certificate, 25 hours, November 2025' },
   },
   {
@@ -68,7 +73,7 @@ export const certifications: Certification[] = [
     title: 'Artificial Intelligence Fundamentals',
     issuer: 'IBM SkillsBuild',
     status: 'completed',
-    description: 'Core concepts of artificial intelligence, machine learning and data analysis.',
+    year: '2025',
     image: { src: ibmAi, width: 1000, height: 773, alt: 'IBM SkillsBuild certificate in Artificial Intelligence Fundamentals' },
   },
   {
