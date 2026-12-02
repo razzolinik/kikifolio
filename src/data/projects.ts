@@ -190,7 +190,6 @@ export const projects: Project[] = [
     title: 'Sales analysis',
     kind: 'other',
     status: 'done',
-    team: 'Team of 3',
     summary: 'Python sales analysis for a small business, on simulated data; I led a team of 3.',
     tech: ['Python'],
     links: { repo: 'https://github.com/razzolinik/PROYECTO-DEV' },
