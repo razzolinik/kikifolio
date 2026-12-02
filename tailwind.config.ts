@@ -7,7 +7,7 @@ export default {
       fontFamily: {
         display: ['"Cormorant Garamond"', "Georgia", "serif"],
         body: ['"Work Sans"', "system-ui", "sans-serif"],
-        jp: ['"Hiragino Mincho ProN"', '"Yu Mincho"', '"Noto Serif JP"', "serif"],
+        jp: ['"Noto Serif JP"', '"Hiragino Mincho ProN"', '"Yu Mincho"', "serif"],
       },
       colors: {
         border: "hsl(var(--border))",

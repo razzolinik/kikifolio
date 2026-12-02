@@ -46,7 +46,7 @@ const ContactForm = () => {
       data-netlify="true"
       netlify-honeypot="bot-field"
       onSubmit={handleSubmit}
-      className="space-y-6"
+      className="flex flex-col items-start gap-6"
     >
       <input type="hidden" name="form-name" value="contact" />
       <p className="hidden">
@@ -56,17 +56,17 @@ const ContactForm = () => {
         </label>
       </p>
 
-      <div>
+      <div className="w-full">
         <label htmlFor="name" className="block text-sm font-medium mb-2">Name</label>
         <input id="name" name="name" type="text" autoComplete="name" required
           value={formData.name} onChange={update('name')} className={fieldClass} />
       </div>
-      <div>
+      <div className="w-full">
         <label htmlFor="email" className="block text-sm font-medium mb-2">Email</label>
         <input id="email" name="email" type="email" autoComplete="email" required
           value={formData.email} onChange={update('email')} className={fieldClass} />
       </div>
-      <div>
+      <div className="w-full">
         <label htmlFor="message" className="block text-sm font-medium mb-2">Message</label>
         <textarea id="message" name="message" rows={5} required
           value={formData.message} onChange={update('message')} className={`${fieldClass} resize-y`} />
@@ -81,7 +81,7 @@ const ContactForm = () => {
         {status === 'sending' ? 'Sending…' : 'Send message'}
       </button>
 
-      <div aria-live="polite">
+      <div aria-live="polite" className="w-full empty:hidden">
         {status === 'sent' && (
           <p className="rounded-xl border border-pink/50 px-4 py-3 text-sm">
             Message sent. I'll reply to the email you left.

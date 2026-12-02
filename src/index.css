@@ -8,7 +8,7 @@
     --background: 40 20% 97%;
     --foreground: 0 0% 10%;
     --card: 40 33% 99%;
-    --muted: 40 15% 92%;
+    --muted: 25 30% 94%;
     --muted-foreground: 0 0% 34%;
     --border: 340 20% 85%;
 
@@ -46,6 +46,8 @@
   h4 {
     @apply font-display;
     text-wrap: balance;
+    /* Old-style figures make "C1" read as "CI" */
+    font-variant-numeric: lining-nums;
   }
 
   :focus-visible {

@@ -11,7 +11,7 @@ const Hero = () => {
         alt=""
         width={1200}
         height={800}
-        fetchPriority="high"
+        {...{ fetchpriority: 'high' }} // React 18 only knows the lowercase attribute
         className="hero-mask absolute right-0 top-0 h-[55%] w-full object-cover object-[55%_30%] opacity-60 lg:h-full lg:w-[62%] lg:opacity-100"
       />
 

@@ -7,7 +7,7 @@ const About = () => {
     <section id="about" className="section">
       <div className="wrap grid items-center gap-14 lg:grid-cols-[1fr_1.35fr] lg:gap-20">
         <ScrollReveal className="order-last lg:order-first">
-          <div className="relative flex aspect-[4/3] items-center justify-center rounded-2xl border border-pink/60 bg-pink-light lg:aspect-[4/5]">
+          <div className="relative flex aspect-[4/3] items-center justify-center rounded-2xl border border-pink/60 bg-pink-light sm:aspect-[5/2] lg:aspect-[4/5]">
             <span lang="ja" className="font-jp text-8xl text-charcoal md:text-9xl" aria-hidden="true">
               キキ
             </span>

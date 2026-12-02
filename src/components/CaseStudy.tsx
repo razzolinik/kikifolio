@@ -18,7 +18,7 @@ const CaseStudy = ({ project }: { project: Project }) => (
           {project.image ? (
             <img {...project.image} loading="lazy" className="h-auto w-full rounded-xl" />
           ) : (
-            <ImagePlaceholder name="MyMemoriesMedia" className="aspect-[4/3] lg:aspect-auto lg:h-full" />
+            <ImagePlaceholder name="MyMemoriesMedia" className="aspect-[4/3] sm:aspect-[5/2] lg:aspect-[4/3]" />
           )}
         </ScrollReveal>
 

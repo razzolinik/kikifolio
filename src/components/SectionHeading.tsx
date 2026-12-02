@@ -13,7 +13,7 @@ const SectionHeading = ({ index, children }: SectionHeadingProps) => (
   <ScrollReveal className="mb-10 md:mb-14">
     <p className="flex items-baseline gap-2.5 text-sm" aria-hidden="true">
       <span className="font-medium tabular-nums">{String(index).padStart(2, '0')}</span>
-      <span lang="ja" className="font-jp text-rose-ink [.on-dark_&]:text-pink">
+      <span lang="ja" className="font-jp text-base text-rose-ink [.on-dark_&]:text-pink">
         {KANJI[index - 1]}
       </span>
     </p>
