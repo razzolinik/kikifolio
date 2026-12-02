@@ -1,7 +1,9 @@
 import { Mail, Linkedin, Github, MapPin, Phone, Download, type LucideIcon } from 'lucide-react';
+import { services } from '@/data/services';
 import { cvLinkProps, site } from '@/data/site';
 import ContactForm from './ContactForm';
 import ScrollReveal from './ScrollReveal';
+import SectionHeading from './SectionHeading';
 
 const channels: { icon: LucideIcon; label: string; value: string; href?: string }[] = [
   { icon: Mail, label: 'Email', value: site.email, href: `mailto:${site.email}` },
@@ -13,15 +15,13 @@ const channels: { icon: LucideIcon; label: string; value: string; href?: string 
 
 const Contact = () => {
   return (
-    <section id="contact" className="section-padding bg-secondary text-secondary-foreground relative overflow-hidden">
-      <div className="container mx-auto relative z-10">
-        <ScrollReveal>
-          <h2 className="text-4xl md:text-5xl font-display font-light mb-12">
-            Let's <span className="italic">talk</span>
-          </h2>
-        </ScrollReveal>
+    <section id="contact" className="section on-dark bg-charcoal text-cream">
+      <div className="wrap">
+        <SectionHeading index={7}>
+          Let's <span className="italic">talk</span>
+        </SectionHeading>
 
-        <div className="grid lg:grid-cols-[1.2fr_1fr] gap-12 lg:gap-20">
+        <div className="grid gap-12 lg:grid-cols-[1.2fr_1fr] lg:gap-20">
           <ScrollReveal>
             <ContactForm />
           </ScrollReveal>
@@ -30,14 +30,14 @@ const Contact = () => {
             <ul className="divide-y divide-cream/15 border-y border-cream/15">
               {channels.map(({ icon: Icon, label, value, href }) => (
                 <li key={label} className="flex items-center gap-4 py-4">
-                  <Icon className="w-5 h-5 text-pink shrink-0" aria-hidden="true" />
+                  <Icon className="h-5 w-5 shrink-0 text-pink" aria-hidden="true" />
                   <div className="min-w-0">
                     <span className="block text-sm text-cream/70">{label}</span>
                     {href ? (
                       <a
                         href={href}
                         {...(href.startsWith('http') && { target: '_blank', rel: 'noopener noreferrer' })}
-                        className="font-medium break-words underline-offset-4 decoration-pink hover:underline"
+                        className="break-words font-medium decoration-pink underline-offset-4 hover:underline"
                       >
                         {value}
                       </a>
@@ -49,12 +49,21 @@ const Contact = () => {
               ))}
             </ul>
 
-            <a {...cvLinkProps} className="inline-flex items-center gap-2 mt-8 text-pink font-medium underline underline-offset-4">
+            <a {...cvLinkProps} className="text-link mt-8">
               <Download size={18} aria-hidden="true" />
               Download CV
             </a>
           </ScrollReveal>
         </div>
+
+        <ScrollReveal className="mt-16 border-t border-cream/15 pt-10 md:mt-20">
+          <h3 className="text-2xl">Also available for freelance</h3>
+          <ul className="mt-5 grid gap-x-10 gap-y-4 text-cream/85 md:grid-cols-3">
+            {services.map((service) => (
+              <li key={service} className="leading-relaxed">{service}</li>
+            ))}
+          </ul>
+        </ScrollReveal>
       </div>
     </section>
   );
