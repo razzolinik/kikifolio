@@ -1,10 +1,14 @@
 import { useEffect, useRef, useState } from 'react';
 
-export const useScrollAnimation = () => {
-  const ref = useRef<HTMLDivElement>(null);
+/** True from the first time the element enters the screen. */
+export const useInView = <T extends HTMLElement = HTMLDivElement>(rootMargin = '0px 0px -10% 0px') => {
+  const ref = useRef<T>(null);
   const [isVisible, setIsVisible] = useState(false);
 
   useEffect(() => {
+    const element = ref.current;
+    if (!element) return;
+
     const observer = new IntersectionObserver(
       ([entry]) => {
         if (entry.isIntersecting) {
@@ -12,15 +16,11 @@ export const useScrollAnimation = () => {
           observer.disconnect();
         }
       },
-      { rootMargin: '0px 0px -8% 0px' }
+      { rootMargin }
     );
-
-    if (ref.current) {
-      observer.observe(ref.current);
-    }
-
+    observer.observe(element);
     return () => observer.disconnect();
-  }, []);
+  }, [rootMargin]);
 
   return { ref, isVisible };
 };
