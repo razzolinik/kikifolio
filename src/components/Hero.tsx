@@ -1,16 +1,9 @@
 import { ArrowDown, Download, Mail } from 'lucide-react';
 import heroBg from '@/assets/hero-bg.png';
 import kikiLogo from '@/assets/kiki-logo.png';
-import CV from '@/assets/cv_RazzoliniKhiara_H.pdf';
+import { cvLinkProps } from '@/data/site';
 
 const Hero = () => {
-  const handleDownloadCV = () => {
-    const link = document.createElement('a');
-    link.href = CV;
-    link.download = 'cv_RazzoliniKhiara_H.pdf';
-    link.click();
-  };
-
   return (
     <section className="relative min-h-screen flex items-center justify-center overflow-hidden">
       {/* Background Image with Overlay */}
@@ -76,10 +69,10 @@ const Hero = () => {
           <a href="#projects" className="btn-primary flex items-center gap-2">
             <span>View Projects</span>
           </a>
-          <button onClick={handleDownloadCV} className="btn-outline flex items-center gap-2">
+          <a {...cvLinkProps} className="btn-outline flex items-center gap-2">
             <Download size={18} />
             <span>Download CV</span>
-          </button>
+          </a>
           <a href="#contact" className="btn-glass flex items-center gap-2">
             <Mail size={18} />
             <span>Contact Me</span>

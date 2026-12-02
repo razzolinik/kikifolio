@@ -20,8 +20,8 @@ const Footer = () => {
 
           {/* Copyright */}
             <p className="text-sm text-muted-foreground flex items-center gap-1">
-            &copy; {currentYear} <a href="https://github.com/razzolink" className="font-bold hover:text-foreground transition-colors">Khiara Razzolini</a>. Made with
-            <Heart className="w-4 h-4 text-pink" fill="currentColor" />
+            &copy; {currentYear} <a href="https://github.com/razzolinik" className="font-bold hover:text-foreground transition-colors">Khiara Razzolini</a>. Made with
+            <Heart className="w-4 h-4 text-rose-ink" fill="currentColor" />
             </p>
 
           {/* Back to top */}

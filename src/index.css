@@ -45,6 +45,8 @@
     --pink: 340 60% 75%;
     --pink-light: 340 50% 88%;
     --pink-glow: 340 70% 80%;
+    /* Pink for text on cream: 5.5:1 */
+    --rose-ink: 340 60% 45%;
     
     /* Glassmorphism */
     --glass-bg: 40 20% 97% / 0.6;

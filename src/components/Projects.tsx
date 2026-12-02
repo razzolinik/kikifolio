@@ -33,8 +33,8 @@ const projects = [
     title: 'Pescando : Habit and Productivity Tracker',
     description: 'Final project for web development course. A habit tracker app built with MERN stack. Features include user authentication, habit creation, progress tracking, and data visualization.',
     tech: ['React', 'TailwindCSS', 'Express', 'MongoDB', 'Node.js', 'Postman', 'Vite'],
-    demoUrl: 'https://github.com/LautaroZ01/pescando-client',
-    githubUrl: 'https://github.com/LautaroZ01/pescando-server',
+    githubUrl: 'https://github.com/LautaroZ01/pescando-client',
+    githubServerUrl: 'https://github.com/LautaroZ01/pescando-server',
     gradient: 'from-accent/60 to-pink/40',
     image: pescandoPreview,
   },
@@ -53,7 +53,6 @@ const projects = [
     title: 'FastNotes : Java EE Note Taking App',
     description: 'A full-featured note-taking web application built with Java EE, JSP, and Servlets. Features user login, CRUD operations for notes, rich text.',
     tech: ['Java EE', 'JSP', 'Servlets', 'MySQL', 'GlassFish'],
-    demoUrl: 'https://github.com/razzolinik/FastNotes',
     githubUrl: 'https://github.com/razzolinik/FastNotes',
     gradient: 'from-pink-light/50 to-accent/50',
     image: fastnotesPreview,
@@ -81,7 +80,7 @@ const Projects = () => {
         {/* Header */}
         <ScrollReveal>
           <div className="text-center mb-16">
-            <span className="text-pink text-sm tracking-widest uppercase font-medium">My Work</span>
+            <span className="text-rose-ink text-sm tracking-widest uppercase font-medium">My Work</span>
             <h2 className="text-4xl md:text-5xl font-display font-light mt-2">
               Featured <span className="italic">Projects</span>
             </h2>
@@ -116,34 +115,12 @@ const Projects = () => {
 
                   {/* Degradado suave encima para que combine con tu estética */}
                   <div className="absolute inset-0 bg-gradient-to-b from-background/10 via-transparent to-background/20" />
-
-                  {/* Hover Overlay */}
-                  <div className="absolute inset-0 bg-secondary/80 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center gap-4">
-                    <a
-                      href={project.demoUrl}
-                      className="w-12 h-12 rounded-full bg-secondary-foreground text-secondary flex items-center justify-center hover:scale-110 transition-transform"
-                      aria-label="View Demo"
-                      target="_blank"
-                      rel="noreferrer"
-                    >
-                      <ExternalLink size={20} />
-                    </a>
-                    <a
-                      href={project.githubUrl}
-                      className="w-12 h-12 rounded-full bg-secondary-foreground text-secondary flex items-center justify-center hover:scale-110 transition-transform"
-                      aria-label="View Code"
-                      target="_blank"
-                      rel="noreferrer"
-                    >
-                      <Github size={20} />
-                    </a>
-                  </div>
                 </div>
 
 
                 {/* Content */}
                 <div className="p-6">
-                  <h3 className="text-xl font-display font-medium mb-2 group-hover:text-pink transition-colors flex items-center gap-2">
+                  <h3 className="text-xl font-display font-medium mb-2 group-hover:text-rose-ink transition-colors flex items-center gap-2">
                     {project.title}
                     <ArrowUpRight size={18} className="opacity-0 group-hover:opacity-100 transition-opacity" />
                   </h3>
@@ -154,6 +131,21 @@ const Projects = () => {
                         {tech}
                       </span>
                     ))}
+                  </div>
+                  <div className="flex flex-wrap gap-4 mt-4 text-sm font-medium">
+                    {project.demoUrl && (
+                      <a href={project.demoUrl} target="_blank" rel="noreferrer" className="inline-flex items-center gap-1.5 underline underline-offset-4">
+                        <ExternalLink size={16} /> Live demo
+                      </a>
+                    )}
+                    <a href={project.githubUrl} target="_blank" rel="noreferrer" className="inline-flex items-center gap-1.5 underline underline-offset-4">
+                      <Github size={16} /> Code
+                    </a>
+                    {project.githubServerUrl && (
+                      <a href={project.githubServerUrl} target="_blank" rel="noreferrer" className="inline-flex items-center gap-1.5 underline underline-offset-4">
+                        <Github size={16} /> Server code
+                      </a>
+                    )}
                   </div>
                 </div>
               </article>

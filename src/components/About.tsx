@@ -28,7 +28,7 @@ const About = () => {
               {/* Floating Badge */}
               <div className="absolute -bottom-4 -right-4 glass-panel rounded-2xl p-4 animate-float-delayed glow-soft">
                 <div className="flex items-center gap-2">
-                  <Heart className="w-5 h-5 text-pink animate-pulse-soft" fill="currentColor" />
+                  <Heart className="w-5 h-5 text-rose-ink animate-pulse-soft" fill="currentColor" />
                   <span className="text-sm font-medium">Available for remote work</span>
                 </div>
               </div>
@@ -38,9 +38,9 @@ const About = () => {
           {/* Right - Content */}
           <div className="space-y-8">
             <ScrollReveal direction="right">
-              <span className="text-pink text-sm tracking-widest uppercase font-medium">About Me</span>
+              <span className="text-rose-ink text-sm tracking-widest uppercase font-medium">About Me</span>
               <h2 className="text-4xl md:text-5xl font-display font-light mt-2">
-                Creative <span className="italic text-pink">developer</span> with a passion for detail
+                Creative <span className="italic text-rose-ink">developer</span> with a passion for detail
               </h2>
             </ScrollReveal>
 
@@ -55,15 +55,15 @@ const About = () => {
             <ScrollReveal direction="right" delay={200}>
               <div className="grid sm:grid-cols-3 gap-4">
                 <div className="glass-panel rounded-xl p-4 text-center hover:glow-soft transition-all duration-300 hover:-translate-y-1">
-                  <Sparkles className="w-6 h-6 text-pink mx-auto mb-2" />
+                  <Sparkles className="w-6 h-6 text-rose-ink mx-auto mb-2" />
                   <p className="text-sm font-medium">Detail Oriented</p>
                 </div>
                 <div className="glass-panel rounded-xl p-4 text-center hover:glow-soft transition-all duration-300 hover:-translate-y-1">
-                  <Zap className="w-6 h-6 text-pink mx-auto mb-2" />
+                  <Zap className="w-6 h-6 text-rose-ink mx-auto mb-2" />
                   <p className="text-sm font-medium">Fast Learner</p>
                 </div>
                 <div className="glass-panel rounded-xl p-4 text-center hover:glow-soft transition-all duration-300 hover:-translate-y-1">
-                  <Heart className="w-6 h-6 text-pink mx-auto mb-2" />
+                  <Heart className="w-6 h-6 text-rose-ink mx-auto mb-2" />
                   <p className="text-sm font-medium">Passionate</p>
                 </div>
               </div>

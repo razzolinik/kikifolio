@@ -1,4 +1,5 @@
 import type { Config } from "tailwindcss";
+import animate from "tailwindcss-animate";
 
 export default {
   darkMode: ["class"],
@@ -25,6 +26,7 @@ export default {
         foreground: "hsl(var(--foreground))",
         cream: "hsl(var(--cream))",
         charcoal: "hsl(var(--charcoal))",
+        "rose-ink": "hsl(var(--rose-ink))",
         pink: {
           DEFAULT: "hsl(var(--pink))",
           light: "hsl(var(--pink-light))",
@@ -138,5 +140,5 @@ export default {
       },
     },
   },
-  plugins: [require("tailwindcss-animate")],
+  plugins: [animate],
 } satisfies Config;

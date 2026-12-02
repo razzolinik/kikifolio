@@ -39,7 +39,7 @@ const Services = () => {
         {/* Header */}
         <ScrollReveal>
           <div className="text-center mb-16">
-            <span className="text-pink text-sm tracking-widest uppercase font-medium">Freelance</span>
+            <span className="text-rose-ink text-sm tracking-widest uppercase font-medium">Freelance</span>
             <h2 className="text-4xl md:text-5xl font-display font-light mt-2">
               Services <span className="italic">I Offer</span>
             </h2>
@@ -55,7 +55,7 @@ const Services = () => {
             <ScrollReveal key={service.title} delay={index * 100}>
               <div className="glass-panel rounded-2xl p-8 h-full group hover:-translate-y-2 transition-all duration-500">
                 <div className="w-14 h-14 rounded-2xl bg-pink/20 flex items-center justify-center mb-6 group-hover:glow-soft transition-all">
-                  <service.icon className="w-7 h-7 text-pink" />
+                  <service.icon className="w-7 h-7 text-rose-ink" />
                 </div>
 
                 <h3 className="text-2xl font-display font-medium mb-3">{service.title}</h3>
@@ -72,7 +72,7 @@ const Services = () => {
 
                 <a
                   href="#contact"
-                  className="inline-flex items-center gap-2 text-pink font-medium hover:gap-3 transition-all"
+                  className="inline-flex items-center gap-2 text-rose-ink font-medium hover:gap-3 transition-all"
                 >
                   Get in touch
                   <ArrowRight size={18} />

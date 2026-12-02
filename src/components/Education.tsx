@@ -12,7 +12,7 @@ const Education = () => {
         {/* Header */}
         <ScrollReveal>
           <div className="text-center mb-16">
-            <span className="text-pink text-sm tracking-widest uppercase font-medium">Background</span>
+            <span className="text-rose-ink text-sm tracking-widest uppercase font-medium">Background</span>
             <h2 className="text-4xl md:text-5xl font-display font-light mt-2">
               Education & <span className="italic">Training</span>
             </h2>
@@ -21,25 +21,25 @@ const Education = () => {
 
         <div className="flex flex-col gap-8 max-w-5xl mx-auto">
 
-          {/* UTN FRSN — Hero card, full width */}
+          {/* UTN FRM — Hero card, full width */}
           <ScrollReveal delay={100}>
             <div className="glass-panel rounded-2xl p-8 hover:-translate-y-2 transition-all duration-500 group border border-pink/30 bg-pink/5">
               <div className="flex items-start gap-6">
                 <div className="w-16 h-16 rounded-full bg-pink/25 flex items-center justify-center flex-shrink-0 group-hover:glow-soft transition-all">
-                  <GraduationCap className="w-8 h-8 text-pink" />
+                  <GraduationCap className="w-8 h-8 text-rose-ink" />
                 </div>
                 <div className="flex-1">
                   <div className="flex items-center gap-3 flex-wrap">
                     <span className="text-sm text-muted-foreground">University Studies</span>
-                    <span className="px-3 py-0.5 rounded-full bg-pink text-white text-xs font-semibold tracking-wide">
+                    <span className="px-3 py-0.5 rounded-full bg-rose-ink text-white text-xs font-semibold tracking-wide">
                       Current
                     </span>
                   </div>
                   <h3 className="text-2xl font-display font-medium mt-2">
                     Associate's Degree in Computer Programming
                   </h3>
-                  <p className="text-pink font-semibold mt-2 text-base">
-                    Universidad Tecnológica Nacional — FRSN
+                  <p className="text-rose-ink font-semibold mt-2 text-base">
+                    UTN — Facultad Regional Mendoza (FRM)
                   </p>
                   <p className="text-muted-foreground text-sm mt-3 max-w-2xl">
                     Admission approved and currently in the process of requesting credit transfers from previous studies.
@@ -57,7 +57,7 @@ const Education = () => {
               <div className="glass-panel rounded-2xl p-8 h-full hover:-translate-y-2 transition-all duration-500 group">
                 <div className="flex items-start gap-4">
                   <div className="w-14 h-14 rounded-full bg-pink/20 flex items-center justify-center flex-shrink-0 group-hover:glow-soft transition-all">
-                    <GraduationCap className="w-7 h-7 text-pink" />
+                    <GraduationCap className="w-7 h-7 text-rose-ink" />
                   </div>
                   <div className="flex-1">
                     <div className="flex items-center gap-2 flex-wrap">
@@ -69,7 +69,7 @@ const Education = () => {
                     <h3 className="text-xl font-display font-medium mt-1">
                       Associate's Degree in Computer Programming
                     </h3>
-                    <p className="text-pink font-medium mt-2">
+                    <p className="text-rose-ink font-medium mt-2">
                       Universidad Nacional de Santiago del Estero
                     </p>
                     <p className="text-muted-foreground text-sm mt-2">
@@ -85,14 +85,14 @@ const Education = () => {
               <div className="glass-panel rounded-2xl p-8 h-full hover:-translate-y-2 transition-all duration-500 group">
                 <div className="flex items-start gap-4">
                   <div className="w-14 h-14 rounded-full bg-pink/20 flex items-center justify-center flex-shrink-0 group-hover:glow-soft transition-all">
-                    <Award className="w-7 h-7 text-pink" />
+                    <Award className="w-7 h-7 text-rose-ink" />
                   </div>
                   <div>
                     <span className="text-sm text-muted-foreground">Training Program</span>
                     <h3 className="text-xl font-display font-medium mt-1">
                       Fullstack Web Development
                     </h3>
-                    <p className="text-pink font-medium mt-2">Educación IT</p>
+                    <p className="text-rose-ink font-medium mt-2">Educación IT</p>
                     <p className="text-muted-foreground text-sm mt-2">
                       Scholarship from Fundación Pescar with support from L'Oréal Fund for Women, Fundación Karuna & JP Morgan.
                     </p>
@@ -115,7 +115,7 @@ const Education = () => {
             <div className="glass-panel rounded-2xl p-8 hover:-translate-y-2 transition-all duration-500 group">
               <div className="flex items-start gap-4">
                 <div className="w-14 h-14 rounded-full bg-pink/20 flex items-center justify-center flex-shrink-0 group-hover:glow-soft transition-all">
-                  <BookOpen className="w-7 h-7 text-pink" />
+                  <BookOpen className="w-7 h-7 text-rose-ink" />
                 </div>
                 <div className="flex-1">
                   <span className="text-sm text-muted-foreground">Relevant Courses</span>
