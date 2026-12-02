@@ -1,68 +1,65 @@
-import { Mail, Linkedin, Github, MapPin, Phone, Download, type LucideIcon } from 'lucide-react';
-import { services } from '@/data/services';
-import { cvLinkProps, site } from '@/data/site';
+import { Mail, Linkedin, Github, MapPin, type LucideIcon } from 'lucide-react';
+import { site } from '@/data/site';
 import ContactForm from './ContactForm';
 import ScrollReveal from './ScrollReveal';
 import SectionHeading from './SectionHeading';
 
-const channels: { icon: LucideIcon; label: string; value: string; href?: string }[] = [
-  { icon: Mail, label: 'Email', value: site.email, href: `mailto:${site.email}` },
-  { icon: Linkedin, label: 'LinkedIn', value: 'razzolinik', href: site.linkedin },
-  { icon: Github, label: 'GitHub', value: '@razzolinik', href: site.github },
-  { icon: Phone, label: 'WhatsApp', value: site.phone, href: site.whatsapp },
-  { icon: MapPin, label: 'Location', value: site.location },
+const channels: { icon: LucideIcon; value: string; href?: string }[] = [
+  { icon: Mail, value: site.email, href: `mailto:${site.email}` },
+  { icon: Linkedin, value: 'LinkedIn', href: site.linkedin },
+  { icon: Github, value: 'GitHub', href: site.github },
+  { icon: MapPin, value: site.location },
 ];
 
 const Contact = () => {
   return (
-    <section id="contact" className="section on-dark bg-charcoal text-cream">
-      <div className="wrap">
-        <SectionHeading index={7}>
-          Let's <span className="italic">talk</span>
-        </SectionHeading>
+    <section id="contact" className="section relative overflow-hidden bg-pink-light">
+      <div
+        aria-hidden="true"
+        data-parallax="0.08"
+        className="disc -bottom-40 -left-32 h-[24rem] w-[24rem] bg-pink/70 md:h-[34rem] md:w-[34rem]"
+      />
 
-        <div className="grid gap-12 lg:grid-cols-[1.2fr_1fr] lg:gap-20">
-          <ScrollReveal>
-            <ContactForm />
-          </ScrollReveal>
+      <div className="wrap relative grid gap-12 lg:grid-cols-[1fr_1.2fr] lg:gap-24">
+        <div>
+          <SectionHeading className="!mb-6">
+            <span className="text-5xl md:text-7xl">
+              Say <span className="italic text-rose-ink">hi</span>
+            </span>
+          </SectionHeading>
 
           <ScrollReveal>
-            <ul className="divide-y divide-cream/15 border-y border-cream/15">
-              {channels.map(({ icon: Icon, label, value, href }) => (
-                <li key={label} className="flex items-center gap-4 py-4">
-                  <Icon className="h-5 w-5 shrink-0 text-pink" aria-hidden="true" />
-                  <div className="min-w-0">
-                    <span className="block text-sm text-cream/70">{label}</span>
-                    {href ? (
-                      <a
-                        href={href}
-                        {...(href.startsWith('http') && { target: '_blank', rel: 'noopener noreferrer' })}
-                        className="break-words font-medium decoration-pink underline-offset-4 hover:underline"
-                      >
-                        {value}
-                      </a>
-                    ) : (
-                      <span className="font-medium">{value}</span>
-                    )}
-                  </div>
+            <p className="max-w-sm text-lg leading-relaxed">
+              Hiring juniors, or stuck with something that should run on its own? Write to me.
+            </p>
+
+            <ul className="mt-8 space-y-4">
+              {channels.map(({ icon: Icon, value, href }) => (
+                <li key={value} className="flex items-center gap-3.5">
+                  <Icon className="h-5 w-5 shrink-0 text-rose-ink" aria-hidden="true" />
+                  {href ? (
+                    <a
+                      href={href}
+                      {...(href.startsWith('http') && { target: '_blank', rel: 'noopener noreferrer' })}
+                      className="min-w-0 break-words font-medium underline decoration-rose-ink/50 underline-offset-4 transition-colors hover:text-rose-ink"
+                    >
+                      {value}
+                    </a>
+                  ) : (
+                    <span>{value}</span>
+                  )}
                 </li>
               ))}
             </ul>
 
-            <a {...cvLinkProps} className="text-link mt-8">
-              <Download size={18} aria-hidden="true" />
-              Download CV
-            </a>
+            <p className="mt-8 max-w-sm text-sm leading-relaxed">
+              I also take freelance work: small business websites, n8n automations and manual QA.
+            </p>
           </ScrollReveal>
         </div>
 
-        <ScrollReveal className="mt-16 border-t border-cream/15 pt-10 md:mt-20">
-          <h3 className="text-2xl">Also available for freelance</h3>
-          <ul className="mt-5 grid gap-x-10 gap-y-4 text-cream/85 md:grid-cols-3">
-            {services.map((service) => (
-              <li key={service} className="leading-relaxed">{service}</li>
-            ))}
-          </ul>
+        <ScrollReveal slide>
+          <ContactForm />
         </ScrollReveal>
       </div>
     </section>

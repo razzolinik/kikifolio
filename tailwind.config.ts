@@ -17,6 +17,8 @@ export default {
         cream: "hsl(var(--cream) / <alpha-value>)",
         charcoal: "hsl(var(--charcoal) / <alpha-value>)",
         "rose-ink": "hsl(var(--rose-ink) / <alpha-value>)",
+        crimson: "hsl(var(--crimson) / <alpha-value>)",
+        wine: "hsl(var(--wine) / <alpha-value>)",
         pink: {
           DEFAULT: "hsl(var(--pink) / <alpha-value>)",
           light: "hsl(var(--pink-light) / <alpha-value>)",
@@ -25,15 +27,6 @@ export default {
           DEFAULT: "hsl(var(--muted) / <alpha-value>)",
           foreground: "hsl(var(--muted-foreground))",
         },
-      },
-      keyframes: {
-        "fade-in-up": {
-          from: { opacity: "0", transform: "translateY(16px)" },
-          to: { opacity: "1", transform: "translateY(0)" },
-        },
-      },
-      animation: {
-        "fade-in-up": "fade-in-up 0.7s ease-out both",
       },
     },
   },

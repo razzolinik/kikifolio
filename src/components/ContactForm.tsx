@@ -1,14 +1,15 @@
 import { FormEvent, useState } from 'react';
 import { Send } from 'lucide-react';
 import { site } from '@/data/site';
+import Glass from './Glass';
 
 type Status = 'idle' | 'sending' | 'sent' | 'error';
 
 const emptyForm = { name: '', email: '', message: '', 'bot-field': '' };
 
 const fieldClass =
-  'w-full px-4 py-3 rounded-xl bg-cream/5 border border-cream/25 text-cream placeholder:text-cream/50 ' +
-  'focus:outline-none focus-visible:border-pink focus-visible:ring-2 focus-visible:ring-pink transition-colors';
+  'w-full px-4 py-3 rounded-xl bg-cream/80 border border-charcoal/45 ' +
+  'focus:outline-none focus-visible:border-rose-ink focus-visible:ring-2 focus-visible:ring-rose-ink transition-colors';
 
 /**
  * Sends to Netlify Forms. Netlify only detects forms present in the built HTML,
@@ -72,25 +73,21 @@ const ContactForm = () => {
           value={formData.message} onChange={update('message')} className={`${fieldClass} resize-y`} />
       </div>
 
-      <button
-        type="submit"
-        disabled={status === 'sending'}
-        className="inline-flex items-center justify-center gap-2 w-full sm:w-auto px-7 py-3.5 rounded-xl bg-pink text-charcoal font-medium hover:bg-pink-light transition-colors disabled:opacity-60"
-      >
-        <Send size={18} aria-hidden="true" />
+      <Glass as="button" dark type="submit" disabled={status === 'sending'} className="btn-glass w-full disabled:opacity-60 sm:w-auto">
         {status === 'sending' ? 'Sending…' : 'Send message'}
-      </button>
+        <Send size={18} aria-hidden="true" />
+      </Glass>
 
       <div aria-live="polite" className="w-full empty:hidden">
         {status === 'sent' && (
-          <p className="rounded-xl border border-pink/50 px-4 py-3 text-sm">
+          <p className="rounded-xl border border-rose-ink/50 bg-cream/70 px-4 py-3 text-sm">
             Message sent. I'll reply to the email you left.
           </p>
         )}
         {status === 'error' && (
-          <p className="rounded-xl border border-dashed border-pink px-4 py-3 text-sm">
+          <p className="rounded-xl border border-dashed border-rose-ink bg-cream/70 px-4 py-3 text-sm">
             The message couldn't be sent. Please write to me at{' '}
-            <a href={`mailto:${site.email}`} className="text-pink underline underline-offset-4">{site.email}</a>.
+            <a href={`mailto:${site.email}`} className="text-link">{site.email}</a>.
           </p>
         )}
       </div>

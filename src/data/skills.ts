@@ -1,68 +1,48 @@
 import { projectAnchor } from './projects';
 
-export type Capability = {
-  id: string;
+export type SkillGroup = {
   title: string;
-  includes: string[];
-  proof: { label: string; href: string }[];
+  items: string[];
+  seenIn: { label: string; href: string };
 };
 
-const proof = (label: string, projectId: string) => ({ label, href: `#${projectAnchor(projectId)}` });
+const seenIn = (label: string, projectId: string) => ({ label, href: `#${projectAnchor(projectId)}` });
 
-export const capabilities: Capability[] = [
+export const skillGroups: SkillGroup[] = [
   {
-    id: 'full-stack',
-    title: 'Full-stack development',
-    includes: ['React', 'TypeScript', 'Node.js', 'Express', 'Java', 'REST APIs'],
-    proof: [
-      proof('Kiki Tech Store', 'kiki-tech-store'),
-      proof('Pescando', 'pescando'),
-      proof('Hermanos Jota', 'hermanos-jota'),
-    ],
+    title: 'Frontend',
+    items: ['React', 'TypeScript', 'Vite', 'Tailwind', 'TanStack Query'],
+    seenIn: seenIn('Kiki Tech Store', 'kiki-tech-store'),
   },
   {
-    id: 'automation',
-    title: 'Automation',
-    includes: ['n8n', 'webhooks', 'Meta / WhatsApp API', 'Kommo', 'Retell AI', 'OpenAI'],
-    proof: [proof('Automation case study', 'mymemoriesmedia')],
+    title: 'Backend',
+    // TODO(kiki): lista final de patrones de diseño (solo los que puedas explicar con un ejemplo propio)
+    items: ['Node.js', 'Express', 'Java', 'REST APIs', 'MVC', 'State machines'],
+    seenIn: seenIn('Pescando', 'pescando'),
   },
   {
-    id: 'security-qa',
-    title: 'Security & QA',
-    includes: [
-      'Workflow audits',
-      'manual QA (xAcademy)',
-      'GRC (IBM)',
-      'Cisco Intro to Cybersecurity (in progress)',
-    ],
-    proof: [proof('The exposed API key I caught', 'mymemoriesmedia')],
-  },
-  {
-    id: 'analysis',
-    title: 'Analysis',
-    includes: ['Process mapping with BPMN', 'requirements', 'data analysis in Python'],
-    proof: [proof('Cometa', 'cometa'), proof('Sales analysis', 'sales-analysis')],
-  },
-  {
-    id: 'deploy',
-    title: 'Deploy & infrastructure',
-    includes: ['Custom domains and DNS', 'Vercel', 'Netlify', 'Render', 'Railway', 'environment variables'],
-    proof: [proof('Tu Volkswagen hoy', 'tu-volkswagen-hoy'), proof('Kiki Tech Store', 'kiki-tech-store')],
-  },
-  {
-    id: 'architecture',
-    title: 'Architecture',
-    includes: ['MVC', 'layered services', 'state machines'], // TODO(kiki): lista final de patrones de diseño (solo los que puedas explicar con un ejemplo propio)
-    proof: [
-      proof('Kiki Tech Store', 'kiki-tech-store'),
-      proof('BD II', 'bd2-logistica'),
-      proof('Cometa', 'cometa'),
-    ],
-  },
-  {
-    id: 'databases',
     title: 'Databases',
-    includes: ['MongoDB', 'MySQL', 'PostgreSQL'], // TODO(kiki): decidir si PostgreSQL queda antes de tener un proyecto que lo use
-    proof: [proof('Kiki Tech Store', 'kiki-tech-store'), proof('BD II', 'bd2-logistica')],
+    items: ['MongoDB', 'MySQL', 'PostgreSQL'], // TODO(kiki): decidir si PostgreSQL queda antes de tener un proyecto que lo use
+    seenIn: seenIn('BD II Logística', 'bd2-logistica'),
+  },
+  {
+    title: 'Automation',
+    items: ['n8n', 'Webhooks', 'WhatsApp API', 'Kommo', 'Retell AI', 'OpenAI'],
+    seenIn: seenIn('the n8n case', 'mymemoriesmedia'),
+  },
+  {
+    title: 'Security & QA',
+    items: ['Workflow audits', 'Manual QA', 'GRC'],
+    seenIn: seenIn('the exposed key', 'mymemoriesmedia'),
+  },
+  {
+    title: 'Analysis',
+    items: ['BPMN', 'Requirements', 'Python'],
+    seenIn: seenIn('Cometa', 'cometa'),
+  },
+  {
+    title: 'Deploy',
+    items: ['Vercel', 'Netlify', 'Render', 'Railway', 'Domains and DNS'],
+    seenIn: seenIn('Hermanos Jota', 'hermanos-jota'),
   },
 ];

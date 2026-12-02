@@ -1,53 +1,81 @@
-import { ArrowDown, Download } from 'lucide-react';
+import { CSSProperties } from 'react';
+import { ArrowRight, Download, MapPin } from 'lucide-react';
 import heroBg from '@/assets/hero-bg.webp';
-import kikiLogo from '@/assets/kiki-logo.webp';
 import { cvLinkProps } from '@/data/site';
+import { useRefraction } from '@/hooks/useRefraction';
+import Glass from './Glass';
+
+/** Position in the staggered entrance */
+const step = (i: number) => ({ '--i': i }) as CSSProperties;
 
 const Hero = () => {
+  const cardRef = useRefraction<HTMLElement>(90);
+
   return (
-    <section id="top" className="relative flex min-h-[100svh] items-center overflow-hidden">
+    <section id="top" className="relative flex min-h-[100svh] items-end overflow-hidden lg:items-center">
       <img
         src={heroBg}
         alt=""
         width={1200}
         height={800}
         {...{ fetchpriority: 'high' }} // React 18 only knows the lowercase attribute
-        className="hero-mask absolute right-0 top-0 h-[55%] w-full object-cover object-[55%_30%] opacity-60 lg:h-full lg:w-[62%] lg:opacity-100"
+        data-parallax="-0.06"
+        className="absolute -inset-y-[6%] left-0 h-[112%] w-full object-cover object-[60%_30%]"
       />
+      <div className="absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-background/80" />
 
-      <div className="wrap relative pb-24 pt-32 motion-safe:animate-fade-in-up">
-        <div className="max-w-xl">
-          <img src={kikiLogo} alt="Kiki" width={120} height={120} className="-ml-3 h-28 w-28 md:h-32 md:w-32" />
+      <div lang="ja" aria-hidden="true" className="pointer-events-none absolute inset-0 select-none font-jp leading-none">
+        <span className="kana-in absolute left-[4%] top-[11%] block text-[38vw] text-cream/60 lg:left-auto lg:right-[25%] lg:top-[4%] lg:text-[30vw]" style={step(0)}>
+          <span className="kana-drift block">キ</span>
+        </span>
+        <span className="kana-in absolute right-[2%] top-[20%] block text-[38vw] text-crimson/45 lg:right-[1%] lg:top-[34%] lg:text-[30vw]" style={step(1)}>
+          <span className="kana-drift is-second block">キ</span>
+        </span>
+      </div>
 
-          <h1 className="mt-4 text-6xl leading-[0.95] md:text-7xl lg:text-8xl">
-            Khiara <br />
-            <span className="italic text-rose-ink">Razzolini</span>
-          </h1>
-
-          <p className="mt-8 text-lg font-medium md:text-xl">Full-stack developer · Automation with n8n</p>
-
-          <p className="mt-4 max-w-md leading-relaxed text-foreground/80 md:text-lg">
-            I build web apps and the automations around them. React, Node and Java on the code side; n8n, WhatsApp and
-            CRMs on the automation side.
+      <div className="wrap relative pb-10 pt-28 lg:py-28">
+        <Glass innerRef={cardRef} className="enter max-w-[34rem] p-7 sm:p-10 lg:p-12" style={step(0)}>
+          <p className="enter flex flex-wrap items-center gap-x-5 gap-y-1 text-sm font-medium" style={step(1)}>
+            <span className="inline-flex items-center gap-1.5">
+              <MapPin size={15} className="text-rose-ink" aria-hidden="true" />
+              Argentina
+            </span>
+            <span className="inline-flex items-center gap-2">
+              <span className="h-2 w-2 rounded-full bg-rose-ink" aria-hidden="true" />
+              Available for remote work
+            </span>
           </p>
 
-          <div className="mt-10 flex flex-wrap items-center gap-x-8 gap-y-5">
-            <a href="#projects" className="btn-primary">See projects</a>
+          <h1 className="mt-5 text-[3.6rem] leading-[0.95] sm:text-7xl lg:text-8xl">
+            <span className="rise block overflow-hidden pb-[0.08em]" style={step(2)}>
+              <span>Khiara</span>
+            </span>{' '}
+            <span className="rise -mt-[0.08em] block overflow-hidden pb-[0.14em] italic text-rose-ink" style={step(3)}>
+              <span>Razzolini</span>
+            </span>
+          </h1>
+
+          {/*
+            Other options for this line:
+            "Code, automation and a good eye for detail."
+            "I like making things work, and look good."
+          */}
+          <p className="enter mt-4 max-w-sm text-lg leading-snug md:text-xl" style={step(5)}>
+            I build things that work, and the details nobody sees.
+          </p>
+
+          <div className="enter mt-8 flex flex-wrap items-center gap-x-7 gap-y-5" style={step(6)}>
+            <Glass as="a" dark href="#projects" className="btn-glass">
+              See projects
+              <ArrowRight size={18} aria-hidden="true" />
+            </Glass>
             <a {...cvLinkProps} className="text-link">
               <Download size={18} aria-hidden="true" />
               Download CV
             </a>
           </div>
-        </div>
+        </Glass>
       </div>
-
-      <a
-        href="#about"
-        aria-label="Scroll to About"
-        className="absolute bottom-6 left-1/2 hidden -translate-x-1/2 p-2 text-foreground/70 transition-colors hover:text-foreground md:block"
-      >
-        <ArrowDown size={20} aria-hidden="true" />
-      </a>
     </section>
   );
 };
